@@ -77,7 +77,7 @@ export function Hero() {
                 Смотреть работы
               </a>
             </div>
-            <div className="absolute -right-[45%] bottom-[10%] z-0 hidden xl:block pointer-events-none">
+            <div className="absolute -right-[45%] bottom-[5%] z-0 hidden xl:block pointer-events-none">
       <img 
         src="/Милыи_3D-персонаж_в_задумчивои_позе.png" 
         alt="Маскот Alpha Visual" 
