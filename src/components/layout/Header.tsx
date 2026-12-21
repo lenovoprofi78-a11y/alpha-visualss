@@ -28,7 +28,7 @@ export function Header() {
         >
           {/* Ваш новый логотип */}
   <img 
-    src="/финал_прототип3_black.jpg" 
+    src="/logo_white.png" 
     alt="Alpha Visual Logo" 
     className="h-10 w-auto object-contain" 
   />
