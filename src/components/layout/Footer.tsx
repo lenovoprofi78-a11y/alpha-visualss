@@ -13,7 +13,7 @@ export function Footer() {
       <div className="container-site flex flex-col items-center justify-between gap-8 sm:flex-row">
         <a href="#top" className="flex items-center gap-3">
           <img 
-  src="/favicon_av.png" 
+  src="/favicon_av2.png" 
   alt="Alpha Visual Logo" 
   className="h-8 w-auto object-contain" 
 />
