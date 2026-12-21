@@ -76,9 +76,6 @@ export function Hero() {
               <a href="#portfolio" className="btn-primary w-full sm:w-auto">
                 Смотреть работы
               </a>
-              <a href="#contacts" className="btn-ghost w-full sm:w-auto">
-                Обсудить проект
-              </a>
             </div>
             <div className="absolute -right-[45%] bottom-[10%] z-0 hidden xl:block pointer-events-none">
       <img 
